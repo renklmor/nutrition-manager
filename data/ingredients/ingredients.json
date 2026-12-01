@@ -1,0 +1,2443 @@
+[ {
+  "name" : "Karotten",
+  "nutritionalValues" : {
+    "CALORIES" : 41.0,
+    "PROTEIN" : 0.9,
+    "CARBOHYDRATES" : 9.6,
+    "SUGAR" : 4.7,
+    "FIBER" : 2.8,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Kartoffeln",
+  "nutritionalValues" : {
+    "CALORIES" : 77.0,
+    "PROTEIN" : 2.0,
+    "CARBOHYDRATES" : 17.0,
+    "SUGAR" : 0.8,
+    "FIBER" : 2.2,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Zwiebeln",
+  "nutritionalValues" : {
+    "CALORIES" : 40.0,
+    "PROTEIN" : 1.1,
+    "CARBOHYDRATES" : 9.3,
+    "SUGAR" : 4.2,
+    "FIBER" : 1.7,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Knoblauchzehen",
+  "nutritionalValues" : {
+    "CALORIES" : 149.0,
+    "PROTEIN" : 6.4,
+    "CARBOHYDRATES" : 33.1,
+    "SUGAR" : 1.0,
+    "FIBER" : 2.1,
+    "FAT" : 0.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Tomaten",
+  "nutritionalValues" : {
+    "CALORIES" : 18.0,
+    "PROTEIN" : 0.9,
+    "CARBOHYDRATES" : 3.9,
+    "SUGAR" : 2.6,
+    "FIBER" : 1.2,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Tomatenstueck",
+  "nutritionalValues" : {
+    "CALORIES" : 18.0,
+    "PROTEIN" : 0.9,
+    "CARBOHYDRATES" : 3.9,
+    "SUGAR" : 2.6,
+    "FIBER" : 1.2,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Paprika",
+  "nutritionalValues" : {
+    "CALORIES" : 31.0,
+    "PROTEIN" : 1.0,
+    "CARBOHYDRATES" : 6.0,
+    "SUGAR" : 4.2,
+    "FIBER" : 2.1,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Gurken",
+  "nutritionalValues" : {
+    "CALORIES" : 15.0,
+    "PROTEIN" : 0.7,
+    "CARBOHYDRATES" : 3.6,
+    "SUGAR" : 1.7,
+    "FIBER" : 0.5,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Zucchini",
+  "nutritionalValues" : {
+    "CALORIES" : 17.0,
+    "PROTEIN" : 1.2,
+    "CARBOHYDRATES" : 3.1,
+    "SUGAR" : 2.5,
+    "FIBER" : 1.0,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Auberginen",
+  "nutritionalValues" : {
+    "CALORIES" : 25.0,
+    "PROTEIN" : 1.0,
+    "CARBOHYDRATES" : 6.0,
+    "SUGAR" : 3.5,
+    "FIBER" : 3.0,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Brokkoli",
+  "nutritionalValues" : {
+    "CALORIES" : 34.0,
+    "PROTEIN" : 2.8,
+    "CARBOHYDRATES" : 7.0,
+    "SUGAR" : 1.7,
+    "FIBER" : 2.6,
+    "FAT" : 0.4
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Blumenkohl",
+  "nutritionalValues" : {
+    "CALORIES" : 25.0,
+    "PROTEIN" : 2.0,
+    "CARBOHYDRATES" : 5.0,
+    "SUGAR" : 2.0,
+    "FIBER" : 2.0,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Selleriestangen",
+  "nutritionalValues" : {
+    "CALORIES" : 16.0,
+    "PROTEIN" : 0.7,
+    "CARBOHYDRATES" : 3.0,
+    "SUGAR" : 1.8,
+    "FIBER" : 1.6,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "CELERY" ]
+}, {
+  "name" : "Lauch",
+  "nutritionalValues" : {
+    "CALORIES" : 31.0,
+    "PROTEIN" : 1.5,
+    "CARBOHYDRATES" : 7.6,
+    "SUGAR" : 3.9,
+    "FIBER" : 1.8,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Fruehlingszwiebeln",
+  "nutritionalValues" : {
+    "CALORIES" : 32.0,
+    "PROTEIN" : 1.8,
+    "CARBOHYDRATES" : 7.3,
+    "SUGAR" : 2.3,
+    "FIBER" : 2.6,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Spinat",
+  "nutritionalValues" : {
+    "CALORIES" : 23.0,
+    "PROTEIN" : 2.9,
+    "CARBOHYDRATES" : 3.6,
+    "SUGAR" : 0.4,
+    "FIBER" : 2.2,
+    "FAT" : 0.4
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Feldsalat",
+  "nutritionalValues" : {
+    "CALORIES" : 21.0,
+    "PROTEIN" : 2.0,
+    "CARBOHYDRATES" : 3.5,
+    "SUGAR" : 0.8,
+    "FIBER" : 1.5,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Nuesslisalat",
+  "nutritionalValues" : {
+    "CALORIES" : 21.0,
+    "PROTEIN" : 2.0,
+    "CARBOHYDRATES" : 3.5,
+    "SUGAR" : 0.8,
+    "FIBER" : 1.5,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Kopfsalat",
+  "nutritionalValues" : {
+    "CALORIES" : 15.0,
+    "PROTEIN" : 1.4,
+    "CARBOHYDRATES" : 2.9,
+    "SUGAR" : 0.8,
+    "FIBER" : 1.3,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Rote Bete",
+  "nutritionalValues" : {
+    "CALORIES" : 43.0,
+    "PROTEIN" : 1.6,
+    "CARBOHYDRATES" : 10.0,
+    "SUGAR" : 7.0,
+    "FIBER" : 2.8,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Randen",
+  "nutritionalValues" : {
+    "CALORIES" : 43.0,
+    "PROTEIN" : 1.6,
+    "CARBOHYDRATES" : 10.0,
+    "SUGAR" : 7.0,
+    "FIBER" : 2.8,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Kuerbis",
+  "nutritionalValues" : {
+    "CALORIES" : 26.0,
+    "PROTEIN" : 1.0,
+    "CARBOHYDRATES" : 7.0,
+    "SUGAR" : 2.8,
+    "FIBER" : 0.5,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Sueßkartoffeln",
+  "nutritionalValues" : {
+    "CALORIES" : 86.0,
+    "PROTEIN" : 1.6,
+    "CARBOHYDRATES" : 20.0,
+    "SUGAR" : 4.2,
+    "FIBER" : 3.0,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Suesskartoffel",
+  "nutritionalValues" : {
+    "CALORIES" : 86.0,
+    "PROTEIN" : 1.6,
+    "CARBOHYDRATES" : 20.0,
+    "SUGAR" : 4.2,
+    "FIBER" : 3.0,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Fenchel",
+  "nutritionalValues" : {
+    "CALORIES" : 31.0,
+    "PROTEIN" : 1.2,
+    "CARBOHYDRATES" : 7.3,
+    "SUGAR" : 3.9,
+    "FIBER" : 3.1,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Champignon",
+  "nutritionalValues" : {
+    "CALORIES" : 22.0,
+    "PROTEIN" : 3.1,
+    "CARBOHYDRATES" : 3.3,
+    "SUGAR" : 2.0,
+    "FIBER" : 1.0,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Shiitake",
+  "nutritionalValues" : {
+    "CALORIES" : 34.0,
+    "PROTEIN" : 2.2,
+    "CARBOHYDRATES" : 7.0,
+    "SUGAR" : 2.4,
+    "FIBER" : 2.5,
+    "FAT" : 0.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Shiitake-Pilze",
+  "nutritionalValues" : {
+    "CALORIES" : 34.0,
+    "PROTEIN" : 2.2,
+    "CARBOHYDRATES" : 7.0,
+    "SUGAR" : 2.4,
+    "FIBER" : 2.5,
+    "FAT" : 0.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Peperoni",
+  "nutritionalValues" : {
+    "CALORIES" : 40.0,
+    "PROTEIN" : 1.9,
+    "CARBOHYDRATES" : 9.0,
+    "SUGAR" : 5.0,
+    "FIBER" : 1.5,
+    "FAT" : 0.4
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Mais",
+  "nutritionalValues" : {
+    "CALORIES" : 86.0,
+    "PROTEIN" : 3.4,
+    "CARBOHYDRATES" : 19.0,
+    "SUGAR" : 6.3,
+    "FIBER" : 2.7,
+    "FAT" : 1.4
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Erbsen",
+  "nutritionalValues" : {
+    "CALORIES" : 81.0,
+    "PROTEIN" : 5.4,
+    "CARBOHYDRATES" : 14.5,
+    "SUGAR" : 5.7,
+    "FIBER" : 5.1,
+    "FAT" : 0.4
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Gruene Bohnen",
+  "nutritionalValues" : {
+    "CALORIES" : 31.0,
+    "PROTEIN" : 1.8,
+    "CARBOHYDRATES" : 7.1,
+    "SUGAR" : 3.3,
+    "FIBER" : 3.4,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Rosenkohl",
+  "nutritionalValues" : {
+    "CALORIES" : 43.0,
+    "PROTEIN" : 3.4,
+    "CARBOHYDRATES" : 9.0,
+    "SUGAR" : 2.2,
+    "FIBER" : 3.8,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Weißkohl",
+  "nutritionalValues" : {
+    "CALORIES" : 25.0,
+    "PROTEIN" : 1.3,
+    "CARBOHYDRATES" : 6.0,
+    "SUGAR" : 3.2,
+    "FIBER" : 2.5,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Weisskohl",
+  "nutritionalValues" : {
+    "CALORIES" : 25.0,
+    "PROTEIN" : 1.3,
+    "CARBOHYDRATES" : 6.0,
+    "SUGAR" : 3.2,
+    "FIBER" : 2.5,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Rotkohl",
+  "nutritionalValues" : {
+    "CALORIES" : 31.0,
+    "PROTEIN" : 1.4,
+    "CARBOHYDRATES" : 7.4,
+    "SUGAR" : 3.8,
+    "FIBER" : 2.1,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Sauerkraut",
+  "nutritionalValues" : {
+    "CALORIES" : 19.0,
+    "PROTEIN" : 1.0,
+    "CARBOHYDRATES" : 4.3,
+    "SUGAR" : 1.8,
+    "FIBER" : 2.9,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Oliven",
+  "nutritionalValues" : {
+    "CALORIES" : 115.0,
+    "PROTEIN" : 0.8,
+    "CARBOHYDRATES" : 6.3,
+    "SUGAR" : 0.5,
+    "FIBER" : 3.2,
+    "FAT" : 10.7
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Aepfel",
+  "nutritionalValues" : {
+    "CALORIES" : 52.0,
+    "PROTEIN" : 0.3,
+    "CARBOHYDRATES" : 14.0,
+    "SUGAR" : 10.0,
+    "FIBER" : 2.4,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Birnen",
+  "nutritionalValues" : {
+    "CALORIES" : 57.0,
+    "PROTEIN" : 0.4,
+    "CARBOHYDRATES" : 15.0,
+    "SUGAR" : 10.0,
+    "FIBER" : 3.1,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Bananen",
+  "nutritionalValues" : {
+    "CALORIES" : 89.0,
+    "PROTEIN" : 1.1,
+    "CARBOHYDRATES" : 23.0,
+    "SUGAR" : 12.0,
+    "FIBER" : 2.6,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Orangen",
+  "nutritionalValues" : {
+    "CALORIES" : 47.0,
+    "PROTEIN" : 0.9,
+    "CARBOHYDRATES" : 12.0,
+    "SUGAR" : 9.0,
+    "FIBER" : 2.4,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Zitronen",
+  "nutritionalValues" : {
+    "CALORIES" : 29.0,
+    "PROTEIN" : 1.1,
+    "CARBOHYDRATES" : 9.3,
+    "SUGAR" : 2.5,
+    "FIBER" : 2.8,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Limetten",
+  "nutritionalValues" : {
+    "CALORIES" : 30.0,
+    "PROTEIN" : 0.7,
+    "CARBOHYDRATES" : 10.5,
+    "SUGAR" : 1.7,
+    "FIBER" : 2.8,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Mandarinen",
+  "nutritionalValues" : {
+    "CALORIES" : 53.0,
+    "PROTEIN" : 0.8,
+    "CARBOHYDRATES" : 13.0,
+    "SUGAR" : 10.0,
+    "FIBER" : 1.8,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Grapefruit",
+  "nutritionalValues" : {
+    "CALORIES" : 42.0,
+    "PROTEIN" : 0.8,
+    "CARBOHYDRATES" : 11.0,
+    "SUGAR" : 7.0,
+    "FIBER" : 1.6,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Pfirsiche",
+  "nutritionalValues" : {
+    "CALORIES" : 39.0,
+    "PROTEIN" : 0.9,
+    "CARBOHYDRATES" : 10.0,
+    "SUGAR" : 8.0,
+    "FIBER" : 1.5,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Nektarinen",
+  "nutritionalValues" : {
+    "CALORIES" : 44.0,
+    "PROTEIN" : 1.1,
+    "CARBOHYDRATES" : 11.0,
+    "SUGAR" : 8.4,
+    "FIBER" : 1.7,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Aprikosen",
+  "nutritionalValues" : {
+    "CALORIES" : 48.0,
+    "PROTEIN" : 1.4,
+    "CARBOHYDRATES" : 11.0,
+    "SUGAR" : 9.2,
+    "FIBER" : 2.0,
+    "FAT" : 0.4
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Pflaumen",
+  "nutritionalValues" : {
+    "CALORIES" : 46.0,
+    "PROTEIN" : 0.7,
+    "CARBOHYDRATES" : 11.0,
+    "SUGAR" : 9.9,
+    "FIBER" : 1.4,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Kirschen",
+  "nutritionalValues" : {
+    "CALORIES" : 63.0,
+    "PROTEIN" : 1.1,
+    "CARBOHYDRATES" : 16.0,
+    "SUGAR" : 12.0,
+    "FIBER" : 2.1,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Erdbeeren",
+  "nutritionalValues" : {
+    "CALORIES" : 33.0,
+    "PROTEIN" : 0.7,
+    "CARBOHYDRATES" : 8.0,
+    "SUGAR" : 4.9,
+    "FIBER" : 2.0,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Himbeeren",
+  "nutritionalValues" : {
+    "CALORIES" : 52.0,
+    "PROTEIN" : 1.2,
+    "CARBOHYDRATES" : 12.0,
+    "SUGAR" : 4.4,
+    "FIBER" : 6.5,
+    "FAT" : 0.7
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Brombeeren",
+  "nutritionalValues" : {
+    "CALORIES" : 43.0,
+    "PROTEIN" : 1.4,
+    "CARBOHYDRATES" : 10.0,
+    "SUGAR" : 4.9,
+    "FIBER" : 5.3,
+    "FAT" : 0.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Heidelbeeren",
+  "nutritionalValues" : {
+    "CALORIES" : 57.0,
+    "PROTEIN" : 0.7,
+    "CARBOHYDRATES" : 14.5,
+    "SUGAR" : 10.0,
+    "FIBER" : 2.4,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Johannisbeeren",
+  "nutritionalValues" : {
+    "CALORIES" : 56.0,
+    "PROTEIN" : 1.4,
+    "CARBOHYDRATES" : 14.0,
+    "SUGAR" : 7.4,
+    "FIBER" : 4.3,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Ananas",
+  "nutritionalValues" : {
+    "CALORIES" : 50.0,
+    "PROTEIN" : 0.5,
+    "CARBOHYDRATES" : 13.0,
+    "SUGAR" : 10.0,
+    "FIBER" : 1.4,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Mangos",
+  "nutritionalValues" : {
+    "CALORIES" : 60.0,
+    "PROTEIN" : 0.8,
+    "CARBOHYDRATES" : 15.0,
+    "SUGAR" : 13.7,
+    "FIBER" : 1.6,
+    "FAT" : 0.4
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Kiwis",
+  "nutritionalValues" : {
+    "CALORIES" : 61.0,
+    "PROTEIN" : 1.1,
+    "CARBOHYDRATES" : 15.0,
+    "SUGAR" : 9.0,
+    "FIBER" : 3.0,
+    "FAT" : 0.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Wassermelonen",
+  "nutritionalValues" : {
+    "CALORIES" : 30.0,
+    "PROTEIN" : 0.6,
+    "CARBOHYDRATES" : 8.0,
+    "SUGAR" : 6.0,
+    "FIBER" : 0.4,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Honigmelonen",
+  "nutritionalValues" : {
+    "CALORIES" : 36.0,
+    "PROTEIN" : 0.5,
+    "CARBOHYDRATES" : 9.0,
+    "SUGAR" : 8.0,
+    "FIBER" : 0.8,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Trauben",
+  "nutritionalValues" : {
+    "CALORIES" : 69.0,
+    "PROTEIN" : 0.7,
+    "CARBOHYDRATES" : 18.0,
+    "SUGAR" : 16.0,
+    "FIBER" : 0.9,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Feigen",
+  "nutritionalValues" : {
+    "CALORIES" : 74.0,
+    "PROTEIN" : 0.8,
+    "CARBOHYDRATES" : 19.0,
+    "SUGAR" : 16.0,
+    "FIBER" : 2.9,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Datteln",
+  "nutritionalValues" : {
+    "CALORIES" : 282.0,
+    "PROTEIN" : 2.5,
+    "CARBOHYDRATES" : 75.0,
+    "SUGAR" : 63.0,
+    "FIBER" : 8.0,
+    "FAT" : 0.4
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Rosinen",
+  "nutritionalValues" : {
+    "CALORIES" : 299.0,
+    "PROTEIN" : 3.1,
+    "CARBOHYDRATES" : 79.0,
+    "SUGAR" : 59.0,
+    "FIBER" : 3.7,
+    "FAT" : 0.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Cranberry",
+  "nutritionalValues" : {
+    "CALORIES" : 325.0,
+    "PROTEIN" : 0.1,
+    "CARBOHYDRATES" : 85.0,
+    "SUGAR" : 70.0,
+    "FIBER" : 5.0,
+    "FAT" : 1.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Cranberries",
+  "nutritionalValues" : {
+    "CALORIES" : 325.0,
+    "PROTEIN" : 0.1,
+    "CARBOHYDRATES" : 85.0,
+    "SUGAR" : 70.0,
+    "FIBER" : 5.0,
+    "FAT" : 1.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Moosbeeren",
+  "nutritionalValues" : {
+    "CALORIES" : 325.0,
+    "PROTEIN" : 0.1,
+    "CARBOHYDRATES" : 85.0,
+    "SUGAR" : 70.0,
+    "FIBER" : 5.0,
+    "FAT" : 1.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Kranichbeeren",
+  "nutritionalValues" : {
+    "CALORIES" : 325.0,
+    "PROTEIN" : 0.1,
+    "CARBOHYDRATES" : 85.0,
+    "SUGAR" : 70.0,
+    "FIBER" : 5.0,
+    "FAT" : 1.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Weizenmehl",
+  "nutritionalValues" : {
+    "CALORIES" : 364.0,
+    "PROTEIN" : 10.0,
+    "CARBOHYDRATES" : 76.0,
+    "SUGAR" : 1.0,
+    "FIBER" : 2.7,
+    "FAT" : 1.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Vollkornmehl",
+  "nutritionalValues" : {
+    "CALORIES" : 340.0,
+    "PROTEIN" : 13.0,
+    "CARBOHYDRATES" : 72.0,
+    "SUGAR" : 1.0,
+    "FIBER" : 10.0,
+    "FAT" : 2.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Dinkelmehl",
+  "nutritionalValues" : {
+    "CALORIES" : 340.0,
+    "PROTEIN" : 14.0,
+    "CARBOHYDRATES" : 70.0,
+    "SUGAR" : 1.0,
+    "FIBER" : 6.0,
+    "FAT" : 2.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Roggenmehl",
+  "nutritionalValues" : {
+    "CALORIES" : 335.0,
+    "PROTEIN" : 8.5,
+    "CARBOHYDRATES" : 76.0,
+    "SUGAR" : 1.0,
+    "FIBER" : 7.0,
+    "FAT" : 1.7
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Maismehl",
+  "nutritionalValues" : {
+    "CALORIES" : 370.0,
+    "PROTEIN" : 7.0,
+    "CARBOHYDRATES" : 79.0,
+    "SUGAR" : 1.0,
+    "FIBER" : 7.3,
+    "FAT" : 1.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Haferflocken",
+  "nutritionalValues" : {
+    "CALORIES" : 379.0,
+    "PROTEIN" : 13.5,
+    "CARBOHYDRATES" : 67.0,
+    "SUGAR" : 1.0,
+    "FIBER" : 10.0,
+    "FAT" : 7.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Reis",
+  "nutritionalValues" : {
+    "CALORIES" : 130.0,
+    "PROTEIN" : 2.4,
+    "CARBOHYDRATES" : 28.0,
+    "SUGAR" : 0.1,
+    "FIBER" : 0.4,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Vollkornreis",
+  "nutritionalValues" : {
+    "CALORIES" : 123.0,
+    "PROTEIN" : 2.7,
+    "CARBOHYDRATES" : 25.6,
+    "SUGAR" : 0.4,
+    "FIBER" : 1.8,
+    "FAT" : 1.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Couscous",
+  "nutritionalValues" : {
+    "CALORIES" : 112.0,
+    "PROTEIN" : 3.8,
+    "CARBOHYDRATES" : 23.0,
+    "SUGAR" : 0.5,
+    "FIBER" : 1.4,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Bulgur",
+  "nutritionalValues" : {
+    "CALORIES" : 83.0,
+    "PROTEIN" : 3.1,
+    "CARBOHYDRATES" : 19.0,
+    "SUGAR" : 0.2,
+    "FIBER" : 4.5,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Quinoa",
+  "nutritionalValues" : {
+    "CALORIES" : 120.0,
+    "PROTEIN" : 4.4,
+    "CARBOHYDRATES" : 21.0,
+    "SUGAR" : 0.9,
+    "FIBER" : 2.8,
+    "FAT" : 1.9
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Hirsen",
+  "nutritionalValues" : {
+    "CALORIES" : 119.0,
+    "PROTEIN" : 3.5,
+    "CARBOHYDRATES" : 23.7,
+    "SUGAR" : 0.2,
+    "FIBER" : 1.3,
+    "FAT" : 1.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Nudeln",
+  "nutritionalValues" : {
+    "CALORIES" : 360.0,
+    "PROTEIN" : 12.0,
+    "CARBOHYDRATES" : 72.0,
+    "SUGAR" : 3.0,
+    "FIBER" : 3.0,
+    "FAT" : 1.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Pasta",
+  "nutritionalValues" : {
+    "CALORIES" : 360.0,
+    "PROTEIN" : 12.0,
+    "CARBOHYDRATES" : 72.0,
+    "SUGAR" : 3.0,
+    "FIBER" : 3.0,
+    "FAT" : 1.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Spaghetti",
+  "nutritionalValues" : {
+    "CALORIES" : 360.0,
+    "PROTEIN" : 12.0,
+    "CARBOHYDRATES" : 72.0,
+    "SUGAR" : 3.0,
+    "FIBER" : 3.0,
+    "FAT" : 1.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Vollkornnudeln",
+  "nutritionalValues" : {
+    "CALORIES" : 350.0,
+    "PROTEIN" : 13.0,
+    "CARBOHYDRATES" : 69.0,
+    "SUGAR" : 3.0,
+    "FIBER" : 8.0,
+    "FAT" : 2.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Brot",
+  "nutritionalValues" : {
+    "CALORIES" : 265.0,
+    "PROTEIN" : 9.0,
+    "CARBOHYDRATES" : 49.0,
+    "SUGAR" : 5.0,
+    "FIBER" : 2.7,
+    "FAT" : 3.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Vollkornbrot",
+  "nutritionalValues" : {
+    "CALORIES" : 247.0,
+    "PROTEIN" : 9.0,
+    "CARBOHYDRATES" : 41.0,
+    "SUGAR" : 5.0,
+    "FIBER" : 7.0,
+    "FAT" : 3.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Broetchen",
+  "nutritionalValues" : {
+    "CALORIES" : 270.0,
+    "PROTEIN" : 9.0,
+    "CARBOHYDRATES" : 50.0,
+    "SUGAR" : 4.0,
+    "FIBER" : 3.0,
+    "FAT" : 3.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Pizzateig",
+  "nutritionalValues" : {
+    "CALORIES" : 260.0,
+    "PROTEIN" : 8.0,
+    "CARBOHYDRATES" : 50.0,
+    "SUGAR" : 2.0,
+    "FIBER" : 2.5,
+    "FAT" : 4.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Blaetterteig",
+  "nutritionalValues" : {
+    "CALORIES" : 400.0,
+    "PROTEIN" : 6.0,
+    "CARBOHYDRATES" : 40.0,
+    "SUGAR" : 2.0,
+    "FIBER" : 2.0,
+    "FAT" : 26.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Paniermehl",
+  "nutritionalValues" : {
+    "CALORIES" : 365.0,
+    "PROTEIN" : 13.0,
+    "CARBOHYDRATES" : 72.0,
+    "SUGAR" : 5.0,
+    "FIBER" : 4.0,
+    "FAT" : 5.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Weizentortillas",
+  "nutritionalValues" : {
+    "CALORIES" : 300.0,
+    "PROTEIN" : 8.0,
+    "CARBOHYDRATES" : 50.0,
+    "SUGAR" : 2.0,
+    "FIBER" : 3.0,
+    "FAT" : 7.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Maistortillas",
+  "nutritionalValues" : {
+    "CALORIES" : 218.0,
+    "PROTEIN" : 5.7,
+    "CARBOHYDRATES" : 45.0,
+    "SUGAR" : 1.0,
+    "FIBER" : 6.0,
+    "FAT" : 2.8
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Vollkornwraps",
+  "nutritionalValues" : {
+    "CALORIES" : 260.0,
+    "PROTEIN" : 9.0,
+    "CARBOHYDRATES" : 40.0,
+    "SUGAR" : 3.0,
+    "FIBER" : 7.0,
+    "FAT" : 7.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Muesli",
+  "nutritionalValues" : {
+    "CALORIES" : 360.0,
+    "PROTEIN" : 11.0,
+    "CARBOHYDRATES" : 60.0,
+    "SUGAR" : 3.0,
+    "FIBER" : 10.0,
+    "FAT" : 7.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Cornflakes",
+  "nutritionalValues" : {
+    "CALORIES" : 360.0,
+    "PROTEIN" : 8.0,
+    "CARBOHYDRATES" : 84.0,
+    "SUGAR" : 4.0,
+    "FIBER" : 3.0,
+    "FAT" : 0.8
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Reisnudeln",
+  "nutritionalValues" : {
+    "CALORIES" : 364.0,
+    "PROTEIN" : 5.0,
+    "CARBOHYDRATES" : 80.0,
+    "SUGAR" : 1.0,
+    "FIBER" : 1.6,
+    "FAT" : 0.6
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Glasnudeln",
+  "nutritionalValues" : {
+    "CALORIES" : 351.0,
+    "PROTEIN" : 0.2,
+    "CARBOHYDRATES" : 86.0,
+    "SUGAR" : 0.5,
+    "FIBER" : 0.5,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Gnocchi",
+  "nutritionalValues" : {
+    "CALORIES" : 150.0,
+    "PROTEIN" : 3.0,
+    "CARBOHYDRATES" : 30.0,
+    "SUGAR" : 1.0,
+    "FIBER" : 2.0,
+    "FAT" : 0.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Kichererbsen",
+  "nutritionalValues" : {
+    "CALORIES" : 164.0,
+    "PROTEIN" : 8.9,
+    "CARBOHYDRATES" : 27.0,
+    "SUGAR" : 4.8,
+    "FIBER" : 7.6,
+    "FAT" : 2.6
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Rote Linsen",
+  "nutritionalValues" : {
+    "CALORIES" : 116.0,
+    "PROTEIN" : 9.0,
+    "CARBOHYDRATES" : 20.0,
+    "SUGAR" : 1.8,
+    "FIBER" : 8.0,
+    "FAT" : 0.4
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Gruene Linsen",
+  "nutritionalValues" : {
+    "CALORIES" : 116.0,
+    "PROTEIN" : 9.0,
+    "CARBOHYDRATES" : 20.0,
+    "SUGAR" : 1.8,
+    "FIBER" : 8.0,
+    "FAT" : 0.4
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Kidneybohnen",
+  "nutritionalValues" : {
+    "CALORIES" : 127.0,
+    "PROTEIN" : 8.7,
+    "CARBOHYDRATES" : 22.8,
+    "SUGAR" : 0.6,
+    "FIBER" : 6.4,
+    "FAT" : 0.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Schwarze Bohnen",
+  "nutritionalValues" : {
+    "CALORIES" : 132.0,
+    "PROTEIN" : 8.9,
+    "CARBOHYDRATES" : 23.7,
+    "SUGAR" : 0.3,
+    "FIBER" : 8.7,
+    "FAT" : 0.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Weiße Bohnen",
+  "nutritionalValues" : {
+    "CALORIES" : 114.0,
+    "PROTEIN" : 7.0,
+    "CARBOHYDRATES" : 20.0,
+    "SUGAR" : 0.3,
+    "FIBER" : 6.0,
+    "FAT" : 0.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Weisse Bohnen",
+  "nutritionalValues" : {
+    "CALORIES" : 114.0,
+    "PROTEIN" : 7.0,
+    "CARBOHYDRATES" : 20.0,
+    "SUGAR" : 0.3,
+    "FIBER" : 6.0,
+    "FAT" : 0.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Sojabohnen",
+  "nutritionalValues" : {
+    "CALORIES" : 141.0,
+    "PROTEIN" : 12.3,
+    "CARBOHYDRATES" : 10.0,
+    "SUGAR" : 3.0,
+    "FIBER" : 4.2,
+    "FAT" : 6.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "SOY" ]
+}, {
+  "name" : "Tofu",
+  "nutritionalValues" : {
+    "CALORIES" : 76.0,
+    "PROTEIN" : 8.0,
+    "CARBOHYDRATES" : 1.9,
+    "SUGAR" : 0.6,
+    "FIBER" : 0.3,
+    "FAT" : 4.8
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "SOY" ]
+}, {
+  "name" : "Tempeh",
+  "nutritionalValues" : {
+    "CALORIES" : 193.0,
+    "PROTEIN" : 20.0,
+    "CARBOHYDRATES" : 9.0,
+    "SUGAR" : 2.0,
+    "FIBER" : 5.0,
+    "FAT" : 11.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "SOY" ]
+}, {
+  "name" : "Edamame",
+  "nutritionalValues" : {
+    "CALORIES" : 121.0,
+    "PROTEIN" : 11.9,
+    "CARBOHYDRATES" : 8.9,
+    "SUGAR" : 2.2,
+    "FIBER" : 5.2,
+    "FAT" : 5.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "SOY" ]
+}, {
+  "name" : "Erdnuesse Geroestet",
+  "nutritionalValues" : {
+    "CALORIES" : 567.0,
+    "PROTEIN" : 25.8,
+    "CARBOHYDRATES" : 16.1,
+    "SUGAR" : 4.7,
+    "FIBER" : 8.5,
+    "FAT" : 49.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "PEANUTS" ]
+}, {
+  "name" : "Mandeln",
+  "nutritionalValues" : {
+    "CALORIES" : 579.0,
+    "PROTEIN" : 21.2,
+    "CARBOHYDRATES" : 21.7,
+    "SUGAR" : 4.4,
+    "FIBER" : 12.5,
+    "FAT" : 49.9
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "NUTS" ]
+}, {
+  "name" : "Haselnuesse",
+  "nutritionalValues" : {
+    "CALORIES" : 628.0,
+    "PROTEIN" : 14.1,
+    "CARBOHYDRATES" : 16.7,
+    "SUGAR" : 4.3,
+    "FIBER" : 9.7,
+    "FAT" : 60.8
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "NUTS" ]
+}, {
+  "name" : "Walnuesse",
+  "nutritionalValues" : {
+    "CALORIES" : 654.0,
+    "PROTEIN" : 15.2,
+    "CARBOHYDRATES" : 13.7,
+    "SUGAR" : 2.6,
+    "FIBER" : 6.7,
+    "FAT" : 65.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "NUTS" ]
+}, {
+  "name" : "Cashews",
+  "nutritionalValues" : {
+    "CALORIES" : 553.0,
+    "PROTEIN" : 18.2,
+    "CARBOHYDRATES" : 30.2,
+    "SUGAR" : 5.9,
+    "FIBER" : 3.3,
+    "FAT" : 43.8
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "NUTS" ]
+}, {
+  "name" : "Pistazien",
+  "nutritionalValues" : {
+    "CALORIES" : 560.0,
+    "PROTEIN" : 20.2,
+    "CARBOHYDRATES" : 28.0,
+    "SUGAR" : 7.7,
+    "FIBER" : 10.3,
+    "FAT" : 45.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "NUTS" ]
+}, {
+  "name" : "Sonnenblumenkerne",
+  "nutritionalValues" : {
+    "CALORIES" : 584.0,
+    "PROTEIN" : 20.8,
+    "CARBOHYDRATES" : 20.0,
+    "SUGAR" : 2.6,
+    "FIBER" : 8.6,
+    "FAT" : 51.5
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "NUTS" ]
+}, {
+  "name" : "Kuerbiskerne",
+  "nutritionalValues" : {
+    "CALORIES" : 559.0,
+    "PROTEIN" : 30.2,
+    "CARBOHYDRATES" : 10.7,
+    "SUGAR" : 1.4,
+    "FIBER" : 6.0,
+    "FAT" : 49.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "NUTS" ]
+}, {
+  "name" : "Leinsamen",
+  "nutritionalValues" : {
+    "CALORIES" : 534.0,
+    "PROTEIN" : 18.3,
+    "CARBOHYDRATES" : 29.0,
+    "SUGAR" : 1.6,
+    "FIBER" : 27.0,
+    "FAT" : 42.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Chiasamen",
+  "nutritionalValues" : {
+    "CALORIES" : 486.0,
+    "PROTEIN" : 16.5,
+    "CARBOHYDRATES" : 42.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 34.4,
+    "FAT" : 30.7
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Sesamsamen",
+  "nutritionalValues" : {
+    "CALORIES" : 573.0,
+    "PROTEIN" : 17.7,
+    "CARBOHYDRATES" : 23.5,
+    "SUGAR" : 0.3,
+    "FIBER" : 11.8,
+    "FAT" : 49.7
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "SESAME" ]
+}, {
+  "name" : "Tahini",
+  "nutritionalValues" : {
+    "CALORIES" : 595.0,
+    "PROTEIN" : 17.0,
+    "CARBOHYDRATES" : 21.0,
+    "SUGAR" : 0.5,
+    "FIBER" : 9.3,
+    "FAT" : 53.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "SESAME" ]
+}, {
+  "name" : "Erdnussbutter",
+  "nutritionalValues" : {
+    "CALORIES" : 588.0,
+    "PROTEIN" : 25.0,
+    "CARBOHYDRATES" : 20.0,
+    "SUGAR" : 9.0,
+    "FIBER" : 6.0,
+    "FAT" : 50.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "PEANUTS" ]
+}, {
+  "name" : "Mandelmus",
+  "nutritionalValues" : {
+    "CALORIES" : 610.0,
+    "PROTEIN" : 21.0,
+    "CARBOHYDRATES" : 18.0,
+    "SUGAR" : 5.0,
+    "FIBER" : 11.0,
+    "FAT" : 55.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "NUTS" ]
+}, {
+  "name" : "Nussmix",
+  "nutritionalValues" : {
+    "CALORIES" : 600.0,
+    "PROTEIN" : 18.0,
+    "CARBOHYDRATES" : 20.0,
+    "SUGAR" : 5.0,
+    "FIBER" : 8.0,
+    "FAT" : 52.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "NUTS", "PEANUTS" ]
+}, {
+  "name" : "Vollmilch",
+  "nutritionalValues" : {
+    "CALORIES" : 64.0,
+    "PROTEIN" : 3.4,
+    "CARBOHYDRATES" : 5.0,
+    "SUGAR" : 5.0,
+    "FIBER" : 0.0,
+    "FAT" : 3.6
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Magermilch",
+  "nutritionalValues" : {
+    "CALORIES" : 35.0,
+    "PROTEIN" : 3.4,
+    "CARBOHYDRATES" : 5.0,
+    "SUGAR" : 5.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Joghurt Nature",
+  "nutritionalValues" : {
+    "CALORIES" : 61.0,
+    "PROTEIN" : 3.5,
+    "CARBOHYDRATES" : 4.7,
+    "SUGAR" : 4.7,
+    "FIBER" : 0.0,
+    "FAT" : 3.3
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Joghurt",
+  "nutritionalValues" : {
+    "CALORIES" : 97.0,
+    "PROTEIN" : 9.0,
+    "CARBOHYDRATES" : 4.0,
+    "SUGAR" : 4.0,
+    "FIBER" : 0.0,
+    "FAT" : 5.0
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Quark",
+  "nutritionalValues" : {
+    "CALORIES" : 67.0,
+    "PROTEIN" : 12.0,
+    "CARBOHYDRATES" : 4.0,
+    "SUGAR" : 4.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Sahne",
+  "nutritionalValues" : {
+    "CALORIES" : 340.0,
+    "PROTEIN" : 2.0,
+    "CARBOHYDRATES" : 3.0,
+    "SUGAR" : 3.0,
+    "FIBER" : 0.0,
+    "FAT" : 35.0
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Schmand",
+  "nutritionalValues" : {
+    "CALORIES" : 240.0,
+    "PROTEIN" : 3.0,
+    "CARBOHYDRATES" : 4.0,
+    "SUGAR" : 4.0,
+    "FIBER" : 0.0,
+    "FAT" : 24.0
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Crème Fraîche",
+  "nutritionalValues" : {
+    "CALORIES" : 292.0,
+    "PROTEIN" : 2.3,
+    "CARBOHYDRATES" : 2.9,
+    "SUGAR" : 2.9,
+    "FIBER" : 0.0,
+    "FAT" : 30.0
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Mascarpone",
+  "nutritionalValues" : {
+    "CALORIES" : 435.0,
+    "PROTEIN" : 4.0,
+    "CARBOHYDRATES" : 4.0,
+    "SUGAR" : 4.0,
+    "FIBER" : 0.0,
+    "FAT" : 45.0
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Frischkaese",
+  "nutritionalValues" : {
+    "CALORIES" : 253.0,
+    "PROTEIN" : 6.0,
+    "CARBOHYDRATES" : 3.0,
+    "SUGAR" : 3.0,
+    "FIBER" : 0.0,
+    "FAT" : 24.0
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Schnittkaese",
+  "nutritionalValues" : {
+    "CALORIES" : 350.0,
+    "PROTEIN" : 25.0,
+    "CARBOHYDRATES" : 2.0,
+    "SUGAR" : 0.5,
+    "FIBER" : 0.0,
+    "FAT" : 27.0
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Hartkaese",
+  "nutritionalValues" : {
+    "CALORIES" : 400.0,
+    "PROTEIN" : 30.0,
+    "CARBOHYDRATES" : 1.0,
+    "SUGAR" : 0.5,
+    "FIBER" : 0.0,
+    "FAT" : 32.0
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Mozzarella",
+  "nutritionalValues" : {
+    "CALORIES" : 280.0,
+    "PROTEIN" : 18.0,
+    "CARBOHYDRATES" : 3.0,
+    "SUGAR" : 1.0,
+    "FIBER" : 0.0,
+    "FAT" : 21.0
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Feta",
+  "nutritionalValues" : {
+    "CALORIES" : 265.0,
+    "PROTEIN" : 14.0,
+    "CARBOHYDRATES" : 4.0,
+    "SUGAR" : 4.0,
+    "FIBER" : 0.0,
+    "FAT" : 21.0
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Parmesan",
+  "nutritionalValues" : {
+    "CALORIES" : 420.0,
+    "PROTEIN" : 38.0,
+    "CARBOHYDRATES" : 4.0,
+    "SUGAR" : 0.5,
+    "FIBER" : 0.0,
+    "FAT" : 28.0
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Butter",
+  "nutritionalValues" : {
+    "CALORIES" : 717.0,
+    "PROTEIN" : 0.9,
+    "CARBOHYDRATES" : 0.1,
+    "SUGAR" : 0.1,
+    "FIBER" : 0.0,
+    "FAT" : 81.0
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Butterschmalz",
+  "nutritionalValues" : {
+    "CALORIES" : 900.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 100.0
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Margarine",
+  "nutritionalValues" : {
+    "CALORIES" : 720.0,
+    "PROTEIN" : 0.5,
+    "CARBOHYDRATES" : 0.5,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 80.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Eier",
+  "nutritionalValues" : {
+    "CALORIES" : 143.0,
+    "PROTEIN" : 12.6,
+    "CARBOHYDRATES" : 0.7,
+    "SUGAR" : 0.7,
+    "FIBER" : 0.0,
+    "FAT" : 9.5
+  },
+  "constituents" : [ "VEGETARIAN", "EGGS" ]
+}, {
+  "name" : "Eiklar",
+  "nutritionalValues" : {
+    "CALORIES" : 52.0,
+    "PROTEIN" : 11.0,
+    "CARBOHYDRATES" : 0.7,
+    "SUGAR" : 0.7,
+    "FIBER" : 0.0,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "EGGS" ]
+}, {
+  "name" : "Eigelb",
+  "nutritionalValues" : {
+    "CALORIES" : 322.0,
+    "PROTEIN" : 16.0,
+    "CARBOHYDRATES" : 3.6,
+    "SUGAR" : 0.7,
+    "FIBER" : 0.0,
+    "FAT" : 27.0
+  },
+  "constituents" : [ "VEGETARIAN", "EGGS" ]
+}, {
+  "name" : "Kefir",
+  "nutritionalValues" : {
+    "CALORIES" : 64.0,
+    "PROTEIN" : 3.6,
+    "CARBOHYDRATES" : 4.5,
+    "SUGAR" : 4.5,
+    "FIBER" : 0.0,
+    "FAT" : 3.5
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Huettenkaese",
+  "nutritionalValues" : {
+    "CALORIES" : 98.0,
+    "PROTEIN" : 11.1,
+    "CARBOHYDRATES" : 3.4,
+    "SUGAR" : 3.4,
+    "FIBER" : 0.0,
+    "FAT" : 4.3
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Skyr",
+  "nutritionalValues" : {
+    "CALORIES" : 64.0,
+    "PROTEIN" : 11.0,
+    "CARBOHYDRATES" : 4.0,
+    "SUGAR" : 4.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Haehnchenbrust",
+  "nutritionalValues" : {
+    "CALORIES" : 120.0,
+    "PROTEIN" : 22.5,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 2.6
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Putenbrust",
+  "nutritionalValues" : {
+    "CALORIES" : 135.0,
+    "PROTEIN" : 29.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 1.0
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Rinderhack",
+  "nutritionalValues" : {
+    "CALORIES" : 250.0,
+    "PROTEIN" : 19.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 20.0
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Rindersteak",
+  "nutritionalValues" : {
+    "CALORIES" : 187.0,
+    "PROTEIN" : 27.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 8.0
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Schweineschnitzel",
+  "nutritionalValues" : {
+    "CALORIES" : 142.0,
+    "PROTEIN" : 21.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 6.0
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Lammfleisch",
+  "nutritionalValues" : {
+    "CALORIES" : 250.0,
+    "PROTEIN" : 25.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 17.0
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Speck",
+  "nutritionalValues" : {
+    "CALORIES" : 541.0,
+    "PROTEIN" : 12.0,
+    "CARBOHYDRATES" : 1.4,
+    "SUGAR" : 1.0,
+    "FIBER" : 0.0,
+    "FAT" : 52.0
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Schinken",
+  "nutritionalValues" : {
+    "CALORIES" : 145.0,
+    "PROTEIN" : 20.0,
+    "CARBOHYDRATES" : 1.5,
+    "SUGAR" : 1.5,
+    "FIBER" : 0.0,
+    "FAT" : 7.0
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Salami",
+  "nutritionalValues" : {
+    "CALORIES" : 407.0,
+    "PROTEIN" : 22.0,
+    "CARBOHYDRATES" : 1.5,
+    "SUGAR" : 1.0,
+    "FIBER" : 0.0,
+    "FAT" : 35.0
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Bratwurst",
+  "nutritionalValues" : {
+    "CALORIES" : 297.0,
+    "PROTEIN" : 14.0,
+    "CARBOHYDRATES" : 2.0,
+    "SUGAR" : 0.5,
+    "FIBER" : 0.0,
+    "FAT" : 26.0
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Lachs",
+  "nutritionalValues" : {
+    "CALORIES" : 208.0,
+    "PROTEIN" : 20.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 13.0
+  },
+  "constituents" : [ "FISH" ]
+}, {
+  "name" : "Kabeljau",
+  "nutritionalValues" : {
+    "CALORIES" : 82.0,
+    "PROTEIN" : 18.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.7
+  },
+  "constituents" : [ "FISH" ]
+}, {
+  "name" : "Thunfisch",
+  "nutritionalValues" : {
+    "CALORIES" : 116.0,
+    "PROTEIN" : 26.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 1.0
+  },
+  "constituents" : [ "FISH" ]
+}, {
+  "name" : "Garnelen",
+  "nutritionalValues" : {
+    "CALORIES" : 99.0,
+    "PROTEIN" : 24.0,
+    "CARBOHYDRATES" : 0.2,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.3
+  },
+  "constituents" : [ "CRUSTACEANS" ]
+}, {
+  "name" : "Muscheln",
+  "nutritionalValues" : {
+    "CALORIES" : 172.0,
+    "PROTEIN" : 24.0,
+    "CARBOHYDRATES" : 7.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 4.5
+  },
+  "constituents" : [ "MOLLUSCS" ]
+}, {
+  "name" : "Hackfleisch Gemischt",
+  "nutritionalValues" : {
+    "CALORIES" : 250.0,
+    "PROTEIN" : 18.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 20.0
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Hackfleisch",
+  "nutritionalValues" : {
+    "CALORIES" : 250.0,
+    "PROTEIN" : 18.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 20.0
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Leberwurst",
+  "nutritionalValues" : {
+    "CALORIES" : 305.0,
+    "PROTEIN" : 14.0,
+    "CARBOHYDRATES" : 2.0,
+    "SUGAR" : 1.0,
+    "FIBER" : 0.0,
+    "FAT" : 28.0
+  },
+  "constituents" : [ "LACTOSE", "EGGS", "MUSTARD" ]
+}, {
+  "name" : "Blutwurst",
+  "nutritionalValues" : {
+    "CALORIES" : 379.0,
+    "PROTEIN" : 14.0,
+    "CARBOHYDRATES" : 1.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 35.0
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Leber",
+  "nutritionalValues" : {
+    "CALORIES" : 165.0,
+    "PROTEIN" : 26.0,
+    "CARBOHYDRATES" : 5.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 3.7
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Tatar",
+  "nutritionalValues" : {
+    "CALORIES" : 195.0,
+    "PROTEIN" : 20.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 13.0
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Olivenoel",
+  "nutritionalValues" : {
+    "CALORIES" : 884.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 100.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Rapsoel",
+  "nutritionalValues" : {
+    "CALORIES" : 884.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 100.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Sonnenblumenoel",
+  "nutritionalValues" : {
+    "CALORIES" : 884.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 100.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Leinoel",
+  "nutritionalValues" : {
+    "CALORIES" : 884.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 100.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Sesamoel",
+  "nutritionalValues" : {
+    "CALORIES" : 884.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 100.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "SESAME" ]
+}, {
+  "name" : "Kokosoel",
+  "nutritionalValues" : {
+    "CALORIES" : 884.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 100.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Kuerbiskernoel",
+  "nutritionalValues" : {
+    "CALORIES" : 884.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 100.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Mayonnaise",
+  "nutritionalValues" : {
+    "CALORIES" : 680.0,
+    "PROTEIN" : 1.0,
+    "CARBOHYDRATES" : 1.0,
+    "SUGAR" : 1.0,
+    "FIBER" : 0.0,
+    "FAT" : 75.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Ketchup",
+  "nutritionalValues" : {
+    "CALORIES" : 112.0,
+    "PROTEIN" : 1.3,
+    "CARBOHYDRATES" : 26.0,
+    "SUGAR" : 22.0,
+    "FIBER" : 0.3,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Senf",
+  "nutritionalValues" : {
+    "CALORIES" : 66.0,
+    "PROTEIN" : 4.4,
+    "CARBOHYDRATES" : 5.7,
+    "SUGAR" : 0.9,
+    "FIBER" : 3.3,
+    "FAT" : 3.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "MUSTARD" ]
+}, {
+  "name" : "Sojasauce",
+  "nutritionalValues" : {
+    "CALORIES" : 53.0,
+    "PROTEIN" : 8.0,
+    "CARBOHYDRATES" : 5.0,
+    "SUGAR" : 0.6,
+    "FIBER" : 0.8,
+    "FAT" : 0.6
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "SOY" ]
+}, {
+  "name" : "Balsamicoessig",
+  "nutritionalValues" : {
+    "CALORIES" : 88.0,
+    "PROTEIN" : 0.5,
+    "CARBOHYDRATES" : 17.0,
+    "SUGAR" : 15.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Weißweinessig",
+  "nutritionalValues" : {
+    "CALORIES" : 19.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 0.3,
+    "SUGAR" : 0.3,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Weissweinessig",
+  "nutritionalValues" : {
+    "CALORIES" : 19.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 0.3,
+    "SUGAR" : 0.3,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Apfelessig",
+  "nutritionalValues" : {
+    "CALORIES" : 22.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 0.9,
+    "SUGAR" : 0.4,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Honig",
+  "nutritionalValues" : {
+    "CALORIES" : 304.0,
+    "PROTEIN" : 0.3,
+    "CARBOHYDRATES" : 82.0,
+    "SUGAR" : 82.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Zucker",
+  "nutritionalValues" : {
+    "CALORIES" : 400.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 100.0,
+    "SUGAR" : 100.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Zucker Braun",
+  "nutritionalValues" : {
+    "CALORIES" : 380.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 98.0,
+    "SUGAR" : 98.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Braunzucker",
+  "nutritionalValues" : {
+    "CALORIES" : 380.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 98.0,
+    "SUGAR" : 98.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Ruebenzucker",
+  "nutritionalValues" : {
+    "CALORIES" : 380.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 98.0,
+    "SUGAR" : 98.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Puderzucker",
+  "nutritionalValues" : {
+    "CALORIES" : 400.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 100.0,
+    "SUGAR" : 100.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Ahornsirup",
+  "nutritionalValues" : {
+    "CALORIES" : 260.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 67.0,
+    "SUGAR" : 60.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Agavendicksaft",
+  "nutritionalValues" : {
+    "CALORIES" : 310.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 76.0,
+    "SUGAR" : 72.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Erdbeermarmelade",
+  "nutritionalValues" : {
+    "CALORIES" : 250.0,
+    "PROTEIN" : 0.5,
+    "CARBOHYDRATES" : 65.0,
+    "SUGAR" : 60.0,
+    "FIBER" : 1.0,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Nougatcreme",
+  "nutritionalValues" : {
+    "CALORIES" : 539.0,
+    "PROTEIN" : 6.0,
+    "CARBOHYDRATES" : 57.0,
+    "SUGAR" : 56.0,
+    "FIBER" : 3.0,
+    "FAT" : 31.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "NUTS", "LACTOSE" ]
+}, {
+  "name" : "Zartbitterschokolade",
+  "nutritionalValues" : {
+    "CALORIES" : 546.0,
+    "PROTEIN" : 4.9,
+    "CARBOHYDRATES" : 61.0,
+    "SUGAR" : 48.0,
+    "FIBER" : 7.0,
+    "FAT" : 31.0
+  },
+  "constituents" : [ "VEGETARIAN" ]
+}, {
+  "name" : "Vollmilchschokolade",
+  "nutritionalValues" : {
+    "CALORIES" : 535.0,
+    "PROTEIN" : 7.6,
+    "CARBOHYDRATES" : 59.0,
+    "SUGAR" : 52.0,
+    "FIBER" : 3.4,
+    "FAT" : 30.0
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+}, {
+  "name" : "Kakaopulver Ungesueßt",
+  "nutritionalValues" : {
+    "CALORIES" : 228.0,
+    "PROTEIN" : 19.6,
+    "CARBOHYDRATES" : 58.0,
+    "SUGAR" : 1.8,
+    "FIBER" : 33.0,
+    "FAT" : 13.7
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Kakaopulver",
+  "nutritionalValues" : {
+    "CALORIES" : 228.0,
+    "PROTEIN" : 19.6,
+    "CARBOHYDRATES" : 58.0,
+    "SUGAR" : 1.8,
+    "FIBER" : 33.0,
+    "FAT" : 13.7
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Backkakao Gezuckert",
+  "nutritionalValues" : {
+    "CALORIES" : 380.0,
+    "PROTEIN" : 5.0,
+    "CARBOHYDRATES" : 85.0,
+    "SUGAR" : 80.0,
+    "FIBER" : 5.0,
+    "FAT" : 4.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Backkakao",
+  "nutritionalValues" : {
+    "CALORIES" : 380.0,
+    "PROTEIN" : 5.0,
+    "CARBOHYDRATES" : 85.0,
+    "SUGAR" : 80.0,
+    "FIBER" : 5.0,
+    "FAT" : 4.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Backpulver",
+  "nutritionalValues" : {
+    "CALORIES" : 53.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 27.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Hefe",
+  "nutritionalValues" : {
+    "CALORIES" : 105.0,
+    "PROTEIN" : 8.0,
+    "CARBOHYDRATES" : 18.1,
+    "SUGAR" : 0.0,
+    "FIBER" : 7.0,
+    "FAT" : 1.9
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Hefe Frisch",
+  "nutritionalValues" : {
+    "CALORIES" : 105.0,
+    "PROTEIN" : 8.0,
+    "CARBOHYDRATES" : 18.1,
+    "SUGAR" : 0.0,
+    "FIBER" : 7.0,
+    "FAT" : 1.9
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Frischhefe",
+  "nutritionalValues" : {
+    "CALORIES" : 105.0,
+    "PROTEIN" : 8.0,
+    "CARBOHYDRATES" : 18.1,
+    "SUGAR" : 0.0,
+    "FIBER" : 7.0,
+    "FAT" : 1.9
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Trockenhefe",
+  "nutritionalValues" : {
+    "CALORIES" : 325.0,
+    "PROTEIN" : 40.0,
+    "CARBOHYDRATES" : 41.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 26.0,
+    "FAT" : 8.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Hefe trocken",
+  "nutritionalValues" : {
+    "CALORIES" : 325.0,
+    "PROTEIN" : 40.0,
+    "CARBOHYDRATES" : 41.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 26.0,
+    "FAT" : 8.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Salz",
+  "nutritionalValues" : {
+    "CALORIES" : 0.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Meersalz",
+  "nutritionalValues" : {
+    "CALORIES" : 0.0,
+    "PROTEIN" : 0.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 0.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "schwarzer Pfeffer",
+  "nutritionalValues" : {
+    "CALORIES" : 251.0,
+    "PROTEIN" : 10.4,
+    "CARBOHYDRATES" : 64.8,
+    "SUGAR" : 0.6,
+    "FIBER" : 26.5,
+    "FAT" : 3.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Kraeutermischung Italienisch",
+  "nutritionalValues" : {
+    "CALORIES" : 270.0,
+    "PROTEIN" : 12.0,
+    "CARBOHYDRATES" : 40.0,
+    "SUGAR" : 5.0,
+    "FIBER" : 25.0,
+    "FAT" : 4.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Italienische Kraeuter",
+  "nutritionalValues" : {
+    "CALORIES" : 270.0,
+    "PROTEIN" : 12.0,
+    "CARBOHYDRATES" : 40.0,
+    "SUGAR" : 5.0,
+    "FIBER" : 25.0,
+    "FAT" : 4.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Currypulver",
+  "nutritionalValues" : {
+    "CALORIES" : 325.0,
+    "PROTEIN" : 14.0,
+    "CARBOHYDRATES" : 58.0,
+    "SUGAR" : 2.0,
+    "FIBER" : 33.0,
+    "FAT" : 14.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Chiliflocken",
+  "nutritionalValues" : {
+    "CALORIES" : 318.0,
+    "PROTEIN" : 12.0,
+    "CARBOHYDRATES" : 56.0,
+    "SUGAR" : 7.2,
+    "FIBER" : 27.0,
+    "FAT" : 17.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Ras al-hanout",
+  "nutritionalValues" : {
+    "CALORIES" : 299.0,
+    "PROTEIN" : 9.87,
+    "CARBOHYDRATES" : 55.8,
+    "SUGAR" : 0.89,
+    "FIBER" : 27.5,
+    "FAT" : 12.7
+  },
+  "constituents" : [ ]
+}, {
+  "name" : "Rote zwiebeln",
+  "nutritionalValues" : {
+    "CALORIES" : 40.0,
+    "PROTEIN" : 1.1,
+    "CARBOHYDRATES" : 9.3,
+    "SUGAR" : 4.2,
+    "FIBER" : 1.7,
+    "FAT" : 0.1
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Fladenbrote",
+  "nutritionalValues" : {
+    "CALORIES" : 285.0,
+    "PROTEIN" : 9.0,
+    "CARBOHYDRATES" : 58.0,
+    "SUGAR" : 3.0,
+    "FIBER" : 3.0,
+    "FAT" : 2.0
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN", "GLUTEN" ]
+}, {
+  "name" : "Cornichons",
+  "nutritionalValues" : {
+    "CALORIES" : 11.0,
+    "PROTEIN" : 0.33,
+    "CARBOHYDRATES" : 2.26,
+    "SUGAR" : 1.34,
+    "FIBER" : 1.2,
+    "FAT" : 0.2
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Pfeffer",
+  "nutritionalValues" : {
+    "CALORIES" : 251.0,
+    "PROTEIN" : 10.4,
+    "CARBOHYDRATES" : 64.0,
+    "SUGAR" : 0.6,
+    "FIBER" : 25.3,
+    "FAT" : 3.3
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Glattblaetttrige petersilie",
+  "nutritionalValues" : {
+    "CALORIES" : 36.0,
+    "PROTEIN" : 2.97,
+    "CARBOHYDRATES" : 6.33,
+    "SUGAR" : 0.85,
+    "FIBER" : 3.3,
+    "FAT" : 0.79
+  },
+  "constituents" : [ "VEGETARIAN", "VEGAN" ]
+}, {
+  "name" : "Pouletgeschnetzeltes",
+  "nutritionalValues" : {
+    "CALORIES" : 108.0,
+    "PROTEIN" : 22.0,
+    "CARBOHYDRATES" : 0.0,
+    "SUGAR" : 0.0,
+    "FIBER" : 0.0,
+    "FAT" : 1.8
+  },
+  "constituents" : [ "GLUTEN", "LACTOSE" ]
+}, {
+  "name" : "Honigjoghurt",
+  "nutritionalValues" : {
+    "CALORIES" : 102.0,
+    "PROTEIN" : 3.3,
+    "CARBOHYDRATES" : 16.5,
+    "SUGAR" : 16.1,
+    "FIBER" : 0.0,
+    "FAT" : 3.3
+  },
+  "constituents" : [ "VEGETARIAN", "LACTOSE" ]
+} ]

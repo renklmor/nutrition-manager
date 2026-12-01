@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.text.TextFlow?>
+
+<AnchorPane prefHeight="800.0" prefWidth="1000.0" stylesheets="@../../../../../styles/common-style.css, @../../../../../styles/guide-view.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ch.zhaw.it.pm3.nutritionmanager.controller.GuideController">
+   <children>
+      <BorderPane AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <top>
+            <HBox alignment="CENTER_LEFT" styleClass="guide-header">
+               <children>
+                  <Label styleClass="guide-title" text="Hilfstext zur Benutzung – NutritionManager" />
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="25.0" right="25.0" top="20.0" />
+               </padding>
+            </HBox>
+         </top>
+         <center>
+            <ScrollPane fitToWidth="true" styleClass="guide-scroll-pane">
+               <content>
+                  <VBox spacing="25.0" styleClass="guide-content">
+                     <children>
+                        <VBox styleClass="guide-intro-card">
+                           <children>
+                              <TextFlow styleClass="guide-intro-text">
+                                 <children>
+                                    <Text text="Diese Benutzeroberfläche dient zur Analyse von Rezepten und zur Anzeige der dazugehörigen Nährwerte sowie Optimierungsvorschlägen." />
+                                 </children>
+                              </TextFlow>
+                           </children>
+                        </VBox>
+
+                        <VBox styleClass="guide-section-card">
+                           <children>
+                              <HBox alignment="CENTER_LEFT" styleClass="guide-section-header">
+                                 <children>
+                                    <Label styleClass="guide-section-number" text="①" />
+                                    <Label styleClass="guide-section-title" text="Rezept eingeben" />
+                                 </children>
+                              </HBox>
+                              <TextFlow styleClass="guide-section-content">
+                                 <children>
+                                    <Text text="Im Feld &#x201E;Rezept eingeben&#x201C; tragen Sie die Zutaten Ihres Rezepts ein." />
+                                 </children>
+                              </TextFlow>
+                              <VBox styleClass="guide-bullet-list">
+                                 <children>
+                                    <HBox alignment="TOP_LEFT">
+                                       <children>
+                                          <Label styleClass="guide-bullet" text="•" />
+                                          <TextFlow>
+                                             <children>
+                                                <Text text="Jede Zutat sollte idealerweise mit Menge und Einheit angegeben werden (z. B. 250 g Spaghetti)." />
+                                             </children>
+                                          </TextFlow>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="TOP_LEFT">
+                                       <children>
+                                          <Label styleClass="guide-bullet" text="•" />
+                                          <TextFlow>
+                                             <children>
+                                                <Text text="Geben Sie jede Zutat in einer neuen Zeile ein, um eine korrekte Analyse zu gewährleisten." />
+                                             </children>
+                                          </TextFlow>
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                              <VBox styleClass="guide-example-box">
+                                 <children>
+                                    <Label styleClass="guide-example-header" text="Beispiel:" />
+                                    <VBox styleClass="guide-example-content">
+                                       <children>
+                                          <Label styleClass="guide-example-item" text="• 250 g Spaghetti" />
+                                          <Label styleClass="guide-example-item" text="• 150 g Speck" />
+                                          <Label styleClass="guide-example-item" text="• 2 Eier" />
+                                       </children>
+                                    </VBox>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </VBox>
+
+                        <VBox styleClass="guide-section-card">
+                           <children>
+                              <HBox alignment="CENTER_LEFT" styleClass="guide-section-header">
+                                 <children>
+                                    <Label styleClass="guide-section-number" text="②" />
+                                    <Label styleClass="guide-section-title" text="Rezept analysieren" />
+                                 </children>
+                              </HBox>
+                              <TextFlow styleClass="guide-section-content">
+                                 <children>
+                                    <Text text="Klicken Sie auf den Button &#x201E;Analysieren des Rezepts&#x201C;, um die Nährwertberechnung zu starten." />
+                                 </children>
+                              </TextFlow>
+                              <VBox styleClass="guide-bullet-list">
+                                 <children>
+                                    <HBox alignment="TOP_LEFT">
+                                       <children>
+                                          <Label styleClass="guide-bullet" text="•" />
+                                          <TextFlow>
+                                             <children>
+                                                <Text text="Das System beginnt die eingegeben Zutaten zu bearbeiten. " />
+                                             </children>
+                                          </TextFlow>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="TOP_LEFT">
+                                       <children>
+                                          <Label styleClass="guide-bullet" text="•" />
+                                          <TextFlow>
+                                             <children>
+                                                <Text text="Nach kurzer Zeit erscheinen die Ergebnisse auf der rechten Seite der Oberfläche." />
+                                             </children>
+                                          </TextFlow>
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </VBox>
+
+                        <VBox styleClass="guide-section-card">
+                           <children>
+                              <HBox alignment="CENTER_LEFT" styleClass="guide-section-header">
+                                 <children>
+                                    <Label styleClass="guide-section-number" text="③" />
+                                    <Label styleClass="guide-section-title" text="Rezeptinformationen" />
+                                 </children>
+                              </HBox>
+                              <TextFlow styleClass="guide-section-content">
+                                 <children>
+                                    <Text text="Im Bereich &#x201E;Rezeptinformationen&#x201C; wird eine strukturierte Übersicht der erkannten Zutaten angezeigt." />
+                                 </children>
+                              </TextFlow>
+                              <VBox styleClass="guide-bullet-list">
+                                 <children>
+                                    <HBox alignment="TOP_LEFT">
+                                       <children>
+                                          <Label styleClass="guide-bullet" text="•" />
+                                          <TextFlow>
+                                             <children>
+                                                <Text text="Hier sehen Sie, wie das System Ihre Eingaben interpretiert hat." />
+                                             </children>
+                                          </TextFlow>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="TOP_LEFT">
+                                       <children>
+                                          <Label styleClass="guide-bullet" text="•" />
+                                          <TextFlow>
+                                             <children>
+                                                <Text text="Nutzen Sie diese Übersicht zur Kontrolle und Korrektur." />
+                                             </children>
+                                          </TextFlow>
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </VBox>
+
+                        <VBox styleClass="guide-section-card">
+                           <children>
+                              <HBox alignment="CENTER_LEFT" styleClass="guide-section-header">
+                                 <children>
+                                    <Label styleClass="guide-section-number" text="④" />
+                                    <Label styleClass="guide-section-title" text="Allergenanzeige" />
+                                 </children>
+                              </HBox>
+                              <TextFlow styleClass="guide-section-content">
+                                 <children>
+                                    <Text text="Unter &#x201E;Allergien&#x201C; werden potenzielle Allergene hervorgehoben, die im Rezept enthalten sind, z. B.:" />
+                                 </children>
+                              </TextFlow>
+                              <VBox styleClass="guide-allergen-examples">
+                                 <children>
+                                    <Label styleClass="guide-allergen-tag" text="Gluten" />
+                                    <Label styleClass="guide-allergen-tag" text="Eier" />
+                                    <Label styleClass="guide-allergen-tag" text="Laktose" />
+                                 </children>
+                              </VBox>
+                              <TextFlow styleClass="guide-section-content">
+                                 <children>
+                                    <Text text="Diese Anzeige unterstützt Sie bei der Bewertung der Verträglichkeit des Rezepts." />
+                                 </children>
+                              </TextFlow>
+                           </children>
+                        </VBox>
+
+                        <VBox styleClass="guide-section-card">
+                           <children>
+                              <HBox alignment="CENTER_LEFT" styleClass="guide-section-header">
+                                 <children>
+                                    <Label styleClass="guide-section-number" text="⑤" />
+                                    <Label styleClass="guide-section-title" text="Nährstoff-Übersicht" />
+                                 </children>
+                              </HBox>
+                              <TextFlow styleClass="guide-section-content">
+                                 <children>
+                                    <Text text="Im Bereich &#x201E;Nährstoff-Übersicht&#x201C; finden Sie die wichtigsten Nährwerte Ihres Rezepts:" />
+                                 </children>
+                              </TextFlow>
+                              <VBox styleClass="guide-nutrition-examples">
+                                 <children>
+                                    <HBox alignment="CENTER_LEFT" styleClass="guide-nutrition-item">
+                                       <children>
+                                          <Label styleClass="guide-nutrition-label" text="Kalorien" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" styleClass="guide-nutrition-item">
+                                       <children>
+                                          <Label styleClass="guide-nutrition-label" text="Fett" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" styleClass="guide-nutrition-item">
+                                       <children>
+                                          <Label styleClass="guide-nutrition-label" text="Kohlenhydrate" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" styleClass="guide-nutrition-item">
+                                       <children>
+                                          <Label styleClass="guide-nutrition-label" text="Protein" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" styleClass="guide-nutrition-item">
+                                       <children>
+                                          <Label styleClass="guide-nutrition-label" text="Zucker" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" styleClass="guide-nutrition-item">
+                                       <children>
+                                          <Label styleClass="guide-nutrition-label" text="Ballaststoffe" />
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                              <TextFlow styleClass="guide-section-content">
+                                 <children>
+                                    <Text text="Die runden Diagramme visualisieren die prozentuale Verteilung der Makronährstoffe und ermöglichen eine schnelle Einschätzung der Ernährungsbilanz." />
+                                 </children>
+                              </TextFlow>
+                           </children>
+                        </VBox>
+
+                        <VBox styleClass="guide-section-card">
+                           <children>
+                              <HBox alignment="CENTER_LEFT" styleClass="guide-section-header">
+                                 <children>
+                                    <Label styleClass="guide-section-number" text="⑥" />
+                                    <Label styleClass="guide-section-title" text="Alternative Zutaten" />
+                                 </children>
+                              </HBox>
+                              <TextFlow styleClass="guide-section-content">
+                                 <children>
+                                    <Text text="Wenn eine unverträgliche Zutat ausgewählt wird, zeigt das System bis zu drei gesündere oder nährstoffoptimierte Alternativen an, z. B.:" />
+                                 </children>
+                              </TextFlow>
+                              <VBox styleClass="guide-alternatives-examples">
+                                 <children>
+                                    <HBox alignment="CENTER_LEFT" styleClass="guide-alternative-item">
+                                       <children>
+                                          <Label styleClass="guide-alternative-original" text="Speck" />
+                                          <Label styleClass="guide-alternative-arrow" text="→" />
+                                          <Label styleClass="guide-alternative-suggestion" text="Putenbrust, Steak" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" styleClass="guide-alternative-item">
+                                       <children>
+                                          <Label styleClass="guide-alternative-original" text="Sahne" />
+                                          <Label styleClass="guide-alternative-arrow" text="→" />
+                                          <Label styleClass="guide-alternative-suggestion" text="Mandelmilch" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" styleClass="guide-alternative-item">
+                                       <children>
+                                          <Label styleClass="guide-alternative-original" text="Spaghetti" />
+                                          <Label styleClass="guide-alternative-arrow" text="→" />
+                                          <Label styleClass="guide-alternative-suggestion" text="Zucchini-Nudeln, Penne, Shirataki-Nudel, Konjak-Nudlen" />
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                              <TextFlow styleClass="guide-section-content">
+                                 <children>
+                                    <Text text="Diese Vorschläge helfen dabei, Kalorien zu sparen, Fett zu reduzieren oder den Proteingehalt zu erhöhen." />
+                                 </children>
+                              </TextFlow>
+                           </children>
+                        </VBox>
+
+                        <VBox styleClass="guide-section-card">
+                           <children>
+                              <HBox alignment="CENTER_LEFT" styleClass="guide-section-header">
+                                 <children>
+                                    <Label styleClass="guide-section-number" text="⑦" />
+                                    <Label styleClass="guide-section-title" text="Profilbereich" />
+                                 </children>
+                              </HBox>
+                              <TextFlow styleClass="guide-section-content">
+                                 <children>
+                                    <Text text="Über den Button &#x201E;Profil&#x201C; oben rechts können Sie auf Ihre persönlichen Einstellungen zugreifen, z. B.:" />
+                                 </children>
+                              </TextFlow>
+                              <VBox styleClass="guide-bullet-list">
+                                 <children>
+                                    <HBox alignment="TOP_LEFT">
+                                       <children>
+                                          <Label styleClass="guide-bullet" text="•" />
+                                          <TextFlow>
+                                             <children>
+                                                <Text text="Ernährungspräferenzen" />
+                                             </children>
+                                          </TextFlow>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="TOP_LEFT">
+                                       <children>
+                                          <Label styleClass="guide-bullet" text="•" />
+                                          <TextFlow>
+                                             <children>
+                                                <Text text="Allergien" />
+                                             </children>
+                                          </TextFlow>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="TOP_LEFT">
+                                       <children>
+                                          <Label styleClass="guide-bullet" text="•" />
+                                          <TextFlow>
+                                             <children>
+                                                <Text text="Persönliche Ziele" />
+                                             </children>
+                                          </TextFlow>
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </VBox>
+
+                        <VBox styleClass="guide-tip-card">
+                           <children>
+                              <Label styleClass="guide-tip-header" text="Tipp" />
+                              <TextFlow styleClass="guide-tip-content">
+                                 <children>
+                                    <Text text="Für möglichst genaue Ergebnisse sollten Sie:" />
+                                 </children>
+                              </TextFlow>
+                              <VBox styleClass="guide-bullet-list">
+                                 <children>
+                                    <HBox alignment="TOP_LEFT">
+                                       <children>
+                                          <Label styleClass="guide-bullet" text="•" />
+                                          <TextFlow>
+                                             <children>
+                                                <Text text="Präzise Mengenangaben verwenden" />
+                                             </children>
+                                          </TextFlow>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="TOP_LEFT">
+                                       <children>
+                                          <Label styleClass="guide-bullet" text="•" />
+                                          <TextFlow>
+                                             <children>
+                                                <Text text="Einheitliche Masse (g, ml, Stück) nutzen" />
+                                             </children>
+                                          </TextFlow>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="TOP_LEFT">
+                                       <children>
+                                          <Label styleClass="guide-bullet" text="•" />
+                                          <TextFlow>
+                                             <children>
+                                                <Text text="Zutaten vollständig auflisten" />
+                                             </children>
+                                          </TextFlow>
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </VBox>
+                     </children>
+                     <padding>
+                        <Insets bottom="30.0" left="25.0" right="25.0" top="0.0" />
+                     </padding>
+                  </VBox>
+               </content>
+            </ScrollPane>
+         </center>
+         <bottom>
+            <HBox alignment="CENTER" styleClass="guide-footer">
+               <children>
+                  <Button fx:id="closeGuideButton" onAction="#closeGuide" styleClass="guide-close-button" text="Schliessen" />
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="25.0" right="25.0" top="15.0" />
+               </padding>
+            </HBox>
+         </bottom>
+      </BorderPane>
+   </children>
+</AnchorPane>

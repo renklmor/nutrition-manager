@@ -1,0 +1,37 @@
+.welcome-root {
+    -fx-background-color: linear-gradient(to top, #e8f5e9 0%, #fafafa 100%);
+}
+
+.welcome-title {
+    -fx-font-size: 36px;
+    -fx-text-fill: #1b5e20;
+    -fx-font-weight: bold;
+}
+
+.welcome-subtitle {
+    -fx-font-size: 24px;
+    -fx-text-fill: #212121;
+    -fx-font-weight: bold;
+}
+
+.start-button {
+    -fx-background-color: #ff9800;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-padding: 15px 50px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 4, 0, 0, 2);
+}
+
+.start-button:hover {
+    -fx-background-color: #f57c00;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 6, 0, 0, 3);
+}
+
+.start-button:pressed {
+    -fx-background-color: #ef6c00;
+}
+

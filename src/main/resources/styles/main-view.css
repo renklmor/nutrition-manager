@@ -1,0 +1,291 @@
+.check-box, .header, .recipe-textarea {
+    -fx-border-color: #e0e0e0
+}
+
+.check-box:hover, .check-box:hover .box {
+    -fx-border-color: #ff9800
+}
+
+.content-scroll-pane {
+    -fx-background-color: #f5f5f5;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif
+}
+
+.header {
+    -fx-background-color: white;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 15 25
+}
+
+.header .label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2e7d32
+}
+
+.main-scroll {
+    -fx-background-color: transparent;
+    -fx-fit-to-width: true
+}
+
+.main-scroll .viewport {
+    -fx-background-color: transparent
+}
+
+.main-content {
+    -fx-background-color: #f5f5f5;
+    -fx-padding: 20
+}
+
+.card, .standard-titled-pane > .title .arrow-button .arrow {
+    -fx-background-color: white
+}
+
+.card {
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 4, 0, 0, 2);
+    -fx-padding: 20
+}
+
+.section-header {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+    -fx-padding: 0 0 15 0
+}
+
+.nutrition-overview, .recipe-input {
+    -fx-spacing: 15
+}
+
+.recipe-textarea {
+    -fx-background-color: #fafafa;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 12;
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333
+}
+
+.recipe-textarea:focused {
+    -fx-border-color: #ff9800;
+    -fx-border-width: 2
+}
+
+.recipe-info-textarea {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333
+}
+
+.recipe-info-textarea:focused {
+    -fx-border-width: 0;
+    -fx-border-color: transparent
+}
+
+.recipe-info-textarea .content {
+    -fx-border-width: 0;
+    -fx-background-color: transparent
+}
+
+.recipe-info-textarea .scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-color: transparent
+}
+
+.recipe-info-textarea .scroll-pane .viewport {
+    -fx-background-color: transparent
+}
+
+.heading, .standard-button, .standard-titled-pane > .title {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 12 24
+}
+
+.standard-button, .standard-titled-pane > .title {
+    -fx-background-color: #ff9800;
+    -fx-font-size: 14px;
+    -fx-cursor: hand
+}
+
+.heading {
+    -fx-background-color: #ed8c0d;
+    -fx-font-size: 12px
+}
+
+.standard-titled-pane > .title > .text {
+    -fx-fill: white
+}
+
+.standard-titled-pane > .title .arrow-button {
+    -fx-background-color: transparent
+}
+
+.standard-titled-pane:expanded > .title {
+    -fx-background-color: #f57c00
+}
+
+.standard-titled-pane:expanded > .title > .text {
+    -fx-fill: white
+}
+
+.standard-titled-pane:pressed > .title {
+    -fx-background-color: #ef6c00
+}
+
+.standard-button:hover {
+    -fx-background-color: #f57c00
+}
+
+.standard-button:pressed {
+    -fx-background-color: #ef6c00
+}
+
+.nutrition-grid {
+    -fx-hgap: 15;
+    -fx-vgap: 12
+}
+
+#allergyContainer, .allergen-container {
+    -fx-vgap: 10;
+    -fx-alignment: center-left
+}
+
+.nutrition-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333;
+    -fx-font-weight: normal
+}
+
+.nutrition-value {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333
+}
+
+.nutrition-unit {
+    -fx-font-size: 14px;
+    -fx-text-fill: #666666;
+    -fx-padding: 0 0 0 5
+}
+
+.macro-progress {
+    -fx-pref-width: 150;
+    -fx-pref-height: 8
+}
+
+.macro-progress .bar {
+    -fx-background-radius: 4;
+    -fx-padding: 0
+}
+
+.calories-progress, .fat-progress, .carb-progress, .protein-progress, .sugar-progress, .fiber-progress {
+    -fx-pref-height: 10;
+    -fx-min-height: 10;
+    -fx-max-height: 10;
+}
+
+.calories-progress .bar {
+    -fx-background-color: #ff9800;
+    -fx-background-radius: 5
+}
+
+.calories-progress .track {
+    -fx-background-color: #fff3e0;
+    -fx-background-radius: 5
+}
+
+.fat-progress .bar {
+    -fx-background-color: #4caf50;
+    -fx-background-radius: 5
+}
+
+.fat-progress .track {
+    -fx-background-color: #e8f5e8;
+    -fx-background-radius: 5
+}
+
+.carb-progress .bar, .protein-progress .bar {
+    -fx-background-color: #ff9800;
+    -fx-background-radius: 5
+}
+
+.carb-progress .track, .protein-progress .track {
+    -fx-background-color: #fff3e0;
+    -fx-background-radius: 5
+}
+
+.sugar-progress .bar {
+    -fx-background-color: #f57c00;
+    -fx-background-radius: 5
+}
+
+.sugar-progress .track {
+    -fx-background-color: #ffe0b2;
+    -fx-background-radius: 5
+}
+
+.fiber-progress .bar {
+    -fx-background-color: #358247;
+    -fx-background-radius: 5
+}
+
+.fiber-progress .track {
+    -fx-background-color: #e8f5e9;
+    -fx-background-radius: 5
+}
+
+.allergen-container {
+    -fx-padding: 10;
+    -fx-hgap: 10
+}
+
+#allergyContainer {
+    -fx-padding: 15;
+    -fx-hgap: 12
+}
+
+.split-pane .split-pane-divider {
+    -fx-padding: 0;
+    -fx-border-width: 0
+}
+
+.split-pane, .split-pane .split-pane-divider {
+    -fx-background-color: transparent
+}
+
+.ingredient-button {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-padding: 8 14;
+    -fx-font-size: 14px;
+    -fx-text-fill: #333;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.08) , 8 , 0 , 0 , 2 );
+    -fx-min-width: 80px;
+    -fx-max-width: 180px;
+}
+
+.ingredient-button:hover {
+    -fx-background-color: #f5f5f5;
+    -fx-border-color: #bdbdbd;
+}
+
+.ingredient-button.conflict:hover {
+    -fx-background-color: #ffcdd2;
+}
+
+.no-alternatives-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #a67c52;
+    -fx-padding: 0 0 15 0
+}

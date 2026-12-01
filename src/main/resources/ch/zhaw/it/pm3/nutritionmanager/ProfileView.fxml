@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<ScrollPane fitToWidth="true" styleClass="content-scroll-pane" stylesheets="@../../../../../styles/common-style.css, @../../../../../styles/profile-view.css" xmlns="http://javafx.com/javafx/21.0.0" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ch.zhaw.it.pm3.nutritionmanager.controller.profilecontroller.ProfileController">
+    <fx:define>
+        <ToggleGroup fx:id="activityLevelToggleGroup" />
+    </fx:define>
+    <content>
+        <VBox alignment="TOP_CENTER" fillWidth="false" minHeight="-Infinity" minWidth="-Infinity" spacing="0.0">
+            <children>
+                <HBox alignment="CENTER_LEFT" minHeight="-Infinity" minWidth="-Infinity" spacing="15.0" styleClass="title-container">
+                    <children>
+                        <Label styleClass="title-label" text="👤 Profil bearbeiten" />
+                    </children>
+                </HBox>
+
+                <VBox alignment="TOP_CENTER" minHeight="-Infinity" minWidth="-Infinity" spacing="30.0" styleClass="main-white-frame" VBox.vgrow="ALWAYS">
+                    <children>
+                        <Label styleClass="main-section-label" text="Persönliche Daten" />
+                        
+                        <VBox alignment="TOP_CENTER" maxWidth="800.0" spacing="25.0" styleClass="personal-data-section-inner">
+                            <children>
+                                <HBox alignment="CENTER_LEFT" spacing="-10.0" style="-fx-background-color: #FAFAFA; -fx-border-color: #CCCCCC; -fx-border-width: 2px; -fx-border-radius: 6px; -fx-background-radius: 6px; -fx-padding: 12px 16px;" styleClass="minimal-input-container name-container">
+                                    <children>
+                                        <Label styleClass="minimal-label" text="Name" />
+                                        <TextField fx:id="nameField" styleClass="minimal-input" userData="Name" />
+                                    </children>
+                                </HBox>
+                                
+                                <HBox alignment="CENTER" spacing="35.0" styleClass="personal-info-container">
+                                    <children>
+                                        <HBox alignment="CENTER" spacing="0.0" style="-fx-background-color: #FAFAFA; -fx-border-color: #CCCCCC; -fx-border-width: 2px; -fx-border-radius: 6px; -fx-background-radius: 6px; -fx-padding: 12px 16px;" styleClass="minimal-input-container age-container">
+                                            <children>
+                                                <Label styleClass="minimal-label" text="Alter" />
+                                                <TextField fx:id="ageField" promptText="30" styleClass="minimal-input" userData="Alter" HBox.hgrow="ALWAYS" />
+                                                <Label styleClass="minimal-unit" text="Jahre" />
+                                            </children>
+                                        </HBox>
+                                        
+                                        <HBox alignment="CENTER" spacing="0.0" style="-fx-background-color: #FAFAFA; -fx-border-color: #CCCCCC; -fx-border-width: 2px; -fx-border-radius: 6px; -fx-background-radius: 6px; -fx-padding: 12px 16px;" styleClass="minimal-input-container weight-container">
+                                            <children>
+                                                <Label styleClass="minimal-label" text="Gewicht" />
+                                                <TextField fx:id="weightField" promptText="70" styleClass="minimal-input" userData="Gewicht" HBox.hgrow="ALWAYS" />
+                                                <Label styleClass="minimal-unit" text="kg" />
+                                            </children>
+                                        </HBox>
+                                        
+                                        <HBox alignment="CENTER" spacing="0.0" style="-fx-background-color: #FAFAFA; -fx-border-color: #CCCCCC; -fx-border-width: 2px; -fx-border-radius: 6px; -fx-background-radius: 6px; -fx-padding: 12px 16px;" styleClass="minimal-input-container height-container">
+                                            <children>
+                                                <Label styleClass="minimal-label" text="Grösse" />
+                                                <TextField fx:id="heightField" promptText="175" styleClass="minimal-input" userData="Grösse" HBox.hgrow="ALWAYS" />
+                                                <Label styleClass="minimal-unit" text="cm" />
+                                            </children>
+                                        </HBox>
+                                    </children>
+                                </HBox>
+                            </children>
+                        </VBox>
+
+                        <VBox alignment="TOP_CENTER" maxWidth="800.0" spacing="20.0" styleClass="gender-activity-section-inner">
+                            <children>
+                                <Label styleClass="sub-section-label" text="Geschlecht" />
+                                <HBox fx:id="genderOptionsContainer" alignment="CENTER" spacing="30.0" styleClass="gender-options-container" />
+
+                                <Label styleClass="sub-section-label" text="Ernährungsform" />
+                                <FlowPane fx:id="dietaryPreferenceContainer" alignment="CENTER" styleClass="allergen-container" />
+
+                                <Label styleClass="sub-section-label" text="Aktivitätslevel" />
+                                <VBox alignment="CENTER" spacing="20.0" styleClass="activity-level-container">
+                                    <children>
+                                        <HBox fx:id="activityRadioContainer" alignment="CENTER" spacing="40.0" styleClass="activity-radio-container">
+                                        </HBox>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </VBox>
+
+                        <VBox alignment="TOP_CENTER" maxWidth="800.0" spacing="20.0" styleClass="allergen-section-inner">
+                            <children>
+                                <Label styleClass="sub-section-label" text="Allergene" />
+                                <FlowPane fx:id="allergenContainer" alignment="CENTER" styleClass="allergen-container" />
+                            </children>
+                        </VBox>
+
+                        <VBox alignment="TOP_CENTER" minHeight="-Infinity" minWidth="-Infinity" spacing="20.0" styleClass="api-section-inner">
+                            <children>
+                                <Label styleClass="sub-section-label" text="API Key" />
+                                <TextField fx:id="apiKeyField" promptText="API-Schlüssel eingeben" styleClass="api-key-field" />
+                                <Label fx:id="infoLabel" styleClass="info-label" visible="false" managed="false" />
+                                <HBox alignment="CENTER" minHeight="-Infinity" minWidth="-Infinity" spacing="10.0" VBox.vgrow="NEVER">
+                                    <children>
+                                        <Button minHeight="-Infinity" minWidth="-Infinity" onAction="#navigateToMainView" styleClass="continue-button" text="Zum NutritionManager" HBox.hgrow="NEVER" />
+                                    </children>
+                                </HBox>
+                            </children>
+                        </VBox>
+                    </children>
+                    <padding>
+                        <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+                    </padding>
+                </VBox>
+            </children>
+            <padding>
+                <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+            </padding>
+        </VBox>
+    </content>
+</ScrollPane>
