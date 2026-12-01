@@ -17,6 +17,14 @@ und Ernährungsformen gegen das eigene Profil und schlägt Alternativen für unp
 **Mein Beitrag:** Austausch unpassender Zutaten mit KI-Vorschlägen, Data-Access-Schicht (DAO) und
 Profil-DTO, Prompts und Fehlerbehebungen in der KI-Anbindung, Checkstyle- und Javadoc-Aufräumarbeiten.
 
+## Screenshots
+
+| Hauptansicht: Rezept eingeben | Profil: Allergene, Ernährungsform, API-Key |
+|---|---|
+| ![Hauptansicht mit Rezepteingabe, Nährstoff-Übersicht und Zutatenersatz](docs/screenshots/main.png) | ![Profilansicht mit persönlichen Daten, Ernährungsform, Aktivität, Allergenen und API-Key](docs/screenshots/profile.png) |
+
+*Vor der Analyse; Ergebnisse brauchen einen eigenen OpenRouter-Key.*
+
 ## API Key erforderlich
 
 Die Anwendung benötigt einen eigenen OpenRouter API Key, um Rezepte zu analysieren und Zutaten zu erkennen. Der API Key wird im Profil gespeichert und bei jeder Analyse verwendet.
@@ -36,14 +44,22 @@ Die Anwendung benötigt einen eigenen OpenRouter API Key, um Rezepte zu analysie
 **Wichtig:** Der API Key wird ausschliesslich lokal im Profil gespeichert (`~/.nutritionmanager/profile.json`, ausserhalb des Projektordners) und nur an OpenRouter gesendet. Für die korrekte Funktionsweise der Anwendung ist die Verwendung eines gültigen API Keys zwingend erforderlich.  
 
 
-## Software starten
+## Software starten und testen
 
-Um die Anwendung zu starten, kann das im Projekt enthaltene Gradle-Wrapper-Skript verwendet werden. Öffne ein Terminal und
-navigiere zum Hauptverzeichnis des Projekts. Um die Anwendung auszuführen, verwende den Befehl `./gradlew run` auf
-Unix-basierten Systemen oder `\gradlew.bat run` unter Windows. Dadurch wird das Projekt kompiliert und die Anwendung
-gestartet. Um die Tests auszuführen, verwende den Befehl `./gradlew test` auf Unix-basierten Systemen oder
-`\gradlew.bat test` unter Windows. Dadurch werden alle im Projekt definierten Unit-Tests ausgeführt, um sicherzustellen,
-dass der Code wie erwartet funktioniert.
+Voraussetzung: JDK 21 (der Gradle-Wrapper lädt alles Weitere).
+
+```bash
+./gradlew run      # App starten (Windows: gradlew.bat run)
+./gradlew test     # 235 Unit- und UI-Tests (JUnit 5, Mockito, TestFX headless)
+./gradlew build    # Kompilieren, Tests und Checkstyle
+```
+
+- Die Tests brauchen **keinen API-Key**: Alle KI-Aufrufe (`AIUtility`) werden mit Mockito
+  statisch gemockt. JavaFX-Tests laufen headless (Monocle).
+- Tests schreiben nie in die echten Daten: Die Zutaten-Datenbank zeigt im Testlauf auf
+  `build/test-data/` (System-Property `nutritionmanager.ingredients`).
+- Coverage-Report: `./gradlew jacocoTestReport` → `build/reports/jacoco/test/html/index.html`.
+- Die echte KI-Anbindung (`AIUtility`) wird manuell mit einem eigenen Key getestet.
 
 ## Nutzung der Anwendung
 
@@ -129,14 +145,26 @@ Orientierungshilfe zum Verständnis der Architektur und des Designs der Software
 
 ### Architektur
 
-NutritionManager folgt dem **MVC-Muster** und stellt so eine klare Trennung zwischen Daten (Model), Darstellung (View)
-und Anwendungslogik (Controller) sicher:
+NutritionManager folgt dem **MVC-Muster**, ergänzt um einige klassische Entwurfsmuster:
 
-- **Model**
+```
+App ──► ViewLoader (Welcome / Main / Profile, FXML)
+          │
+          ▼
+ Controller ──Command──► NutritionManager (Singleton, Fassade)
+ (JavaFX)                   ├── Recipe ── Ingredient ── NutritionalValue / Constituent
+    ▲                       ├── FoodBible  (Zutaten-Cache, JSON) ──► AIUtility ──► OpenRouter
+    └──── Observer ─────────┘── Profile    (DAO ↔ DTO ↔ JSON)
+```
 
-- **View**
-
-- **Controller**
+- **Model** (`model/`): Domäne und Logik. `NutritionManager` koordiniert die Analyse,
+  `FoodBible` cached Nährwerte und Allergene pro Zutat in `data/ingredients/ingredients.json`,
+  damit jede Zutat nur einmal bei der KI angefragt wird. `AIUtility` kapselt alle HTTP-Aufrufe.
+- **View** (`resources/…/*.fxml`, `styles/`): FXML-Layouts und CSS.
+- **Controller** (`controller/`): UI-Logik. Benutzeraktionen laufen über **Commands**
+  (`command/`), die Analyse über eine **Template Method** (`RecipeAnalysisTemplate`) in einem
+  Hintergrund-Thread, Updates zurück an die UI über einen **Observer** (`observer/`).
+- **Persistenz** (`dao/`, `dto/`): Jackson-basierte DAOs; das Profil wird über ein DTO gemappt.
 
 ---
 
@@ -148,8 +176,7 @@ Wo möglich, werden alle öffentlichen Methoden mittels Unit-Tests auf korrekte 
 wir `JUnit Jupiter` und `gradle`. Die Testklassen werden nach dem Schema {Klassenname}Test erstellt und im Verzeichnis
 /test abgelegt. Alle Tests enthalten aussagekräftige Fehlermeldungen und sind im Code dokumentiert. Dies gilt auch für
 Enums und bereits bereitgestellte Klassen, da wir sicherstellen möchten, dass sie wie erwartet funktionieren und für
-zukünftige Änderungen oder Refaktorierungen bereit sind. Alle automatisierten Tests werden bei jedem Build automatisch
-ausgeführt, wenn auf GitHub gepusht wird.
+zukünftige Änderungen oder Refaktorierungen bereit sind. Alle automatisierten Tests laufen bei jedem `./gradlew build`.
 
 Klassen, die nicht mit Unit-Tests getestet werden können, weil sie für die UI verantwortlich sind, werden manuell
 getestet. Dafür wird ein Testprotokoll mit allen relevanten Fällen erstellt. Das Endprodukt soll innerhalb einer
